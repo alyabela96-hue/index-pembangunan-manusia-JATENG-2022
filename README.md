@@ -1,0 +1,1 @@
+# index-pembangunan-manusia-JATENG-2022
